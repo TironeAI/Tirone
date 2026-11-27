@@ -1,8 +1,17 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>Tirone</title>
     <link>https://tironeai.github.io/Tirone/appcast.xml</link>
     <language>en</language>
+    <item>
+      <title>Version 0.2.0</title>
+      <pubDate>Fri, 27 Nov 2026 11:59:46 GMT</pubDate>
+      <sparkle:version>0.2.0</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Tirone now updates itself.&lt;/li&gt;&lt;li&gt;Use your Claude, ChatGPT, Gemini or Copilot subscription, or an API key.&lt;/li&gt;&lt;li&gt;Add context in the quick menu before Tirone writes a reply. It is remembered for the thread.&lt;/li&gt;&lt;li&gt;Attach a folder to a channel in Knowledge base so replies use your notes.&lt;/li&gt;&lt;li&gt;Pick an option in a reply with one click.&lt;/li&gt;&lt;li&gt;Clearer status icons and messages next to the reply field.&lt;/li&gt;&lt;li&gt;If you switch conversations or keep typing, the reply is copied instead of inserted.&lt;/li&gt;&lt;li&gt;Download the AI activity log in AI settings to see how much was read and sent.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/TironeAI/Tirone/releases/download/v0.2.0/Tirone-0.2.0.zip" length="8198427" type="application/octet-stream" sparkle:edSignature="5+uHAnOOlaxYM/dYAaKZn6o+gEP4VHaGOYoqqUdSp0D5LuAk0KzcuibB/Mh+NhnCYVhmNaLPPChv0IGApa81Cg==" />
+    </item>
   </channel>
 </rss>
