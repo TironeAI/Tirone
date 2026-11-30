@@ -5,6 +5,15 @@
     <link>https://tironeai.github.io/Tirone/appcast-beta.xml</link>
     <language>en</language>
     <item>
+      <title>Version 0.2.2</title>
+      <pubDate>Mon, 30 Nov 2026 19:03:01 GMT</pubDate>
+      <sparkle:version>0.2.2</sparkle:version>
+      <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Undo in the Tirone card returns your draft exactly, with its blank lines and formatting.&lt;/li&gt;&lt;li&gt;A choice like [a / b] stays underlined after Accept until you pick an option, and ordinary brackets are no longer flagged.&lt;/li&gt;&lt;li&gt;The chat window keeps the size of the reply card, shows the right author in the reply bar, and Paste to chat works and clears the underlines.&lt;/li&gt;&lt;li&gt;Replace and Accept now change the right text in long drafts with blank lines and emoji. Accept all fixes identical issues in one click, and Skip all skips only identical ones.&lt;/li&gt;&lt;li&gt;Lists keep their markers, including emoji markers. Lines written one per line become a bulleted list, and lists, bold, italic and strikethrough are pasted as real Slack formatting.&lt;/li&gt;&lt;li&gt;A popup above the status icon explains why Enter is blocked. Appearance has a new setting: popups, status text or icon only.&lt;/li&gt;&lt;li&gt;Tirone no longer answers your own message as if it were a question: it polishes your draft or asks for more context.&lt;/li&gt;&lt;li&gt;Underlines and the icon hide as soon as the field moves.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/TironeAI/Tirone/releases/download/v0.2.2/Tirone-0.2.2.zip" length="8454715" type="application/octet-stream" sparkle:edSignature="dRaQRGLkZ0QluQvLS/ZSYLImYCz8UzyWSxl3PBUh+6+adAwtlIu84G1x0LCO84p+LWj3rbQUoEauH4KaO7LzAw==" />
+    </item>
+    <item>
       <title>Version 0.2.1</title>
       <pubDate>Fri, 27 Nov 2026 15:46:01 GMT</pubDate>
       <sparkle:version>0.2.1</sparkle:version>
