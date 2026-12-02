@@ -5,6 +5,15 @@
     <link>https://tironeai.github.io/Tirone/appcast-beta.xml</link>
     <language>en</language>
     <item>
+      <title>Version 0.2.3</title>
+      <pubDate>Wed, 02 Dec 2026 21:17:59 GMT</pubDate>
+      <sparkle:version>0.2.3</sparkle:version>
+      <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;New menus: the status bar menu and the chat window got a new look with Rewrite, Judge the dispute, Suggest the rule, Pause, Block conversation, Reload thread and Clear chat. Right click on the Tirone icon in a field opens the same actions.&lt;/li&gt;&lt;li&gt;Judge the dispute: Tirone reviews a thread as a third party, explains who is right and proposes a compromise, then helps you write the reply.&lt;/li&gt;&lt;li&gt;Suggest the rule: Tirone reads the messages you scrolled in a thread and proposes one new rule for your reply style, which you can accept or cancel.&lt;/li&gt;&lt;li&gt;Pause Tirone for one message from the reply popover. It turns back on after you send or switch the conversation.&lt;/li&gt;&lt;li&gt;Enter is blocked only for choices like [a / b] and unfilled brackets, not for every underline. The notice popup is shown above the underlines.&lt;/li&gt;&lt;li&gt;Tirone keeps the thread messages you scrolled, up to 200, and follows another thread of the same channel as a separate conversation. The field icon hides when the reply field is scrolled out of view.&lt;/li&gt;&lt;li&gt;Settings: your own rules only, reply length, your role and behavior per channel. Tirone checks your text after a short pause in typing and sends fewer requests.&lt;/li&gt;&lt;li&gt;Report a problem sends your message to the team. The About page links to the Help Center and feature requests in your interface language. A short satisfaction question appears from time to time.&lt;/li&gt;&lt;li&gt;Anonymous usage events and error reports help us fix problems faster.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/TironeAI/Tirone/releases/download/v0.2.3/Tirone-0.2.3.zip" length="15659539" type="application/octet-stream" sparkle:edSignature="WIT8YKa6x94jirQRSJV3ZmoQ4ZxNP4XwS9eBHHGEVgrgve/KX8ONeRgUkC8whhV4E7Yp0NOmg3xTQN8vAH9kCw==" />
+    </item>
+    <item>
       <title>Version 0.2.2</title>
       <pubDate>Mon, 30 Nov 2026 19:03:01 GMT</pubDate>
       <sparkle:version>0.2.2</sparkle:version>
