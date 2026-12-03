@@ -5,6 +5,15 @@
     <link>https://tironeai.github.io/Tirone/appcast-beta.xml</link>
     <language>en</language>
     <item>
+      <title>Version 0.2.4</title>
+      <pubDate>Thu, 03 Dec 2026 21:41:35 GMT</pubDate>
+      <sparkle:version>0.2.4</sparkle:version>
+      <sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Accept and Rewrite keep your Slack formatting: bullet and numbered lists, dividers, links, mentions, emoji and quotes stay in place, and Accept no longer freezes Tirone.&lt;/li&gt;&lt;li&gt;Two or more actions in one sentence are suggested as a bullet list, each action on its own line.&lt;/li&gt;&lt;li&gt;Removing a phrase also removes the comma before it, and fixes inside a list item stay in that list.&lt;/li&gt;&lt;li&gt;Sentences with a mention or a link are checked too: only the mention or link itself is left untouched.&lt;/li&gt;&lt;li&gt;Brackets Tirone leaves for you to fill in now have an input in the card: type the value and press Accept.&lt;/li&gt;&lt;li&gt;Underlines and choices like [a / b] are always shown, so the Select options setting is gone.&lt;/li&gt;&lt;li&gt;Issues you skipped come back in a new conversation or after you clear the field.&lt;/li&gt;&lt;li&gt;Tirone popups hide after you leave screenshot mode.&lt;/li&gt;&lt;li&gt;Report a problem opens in a small popup, and the menus got rounded buttons and new icons.&lt;/li&gt;&lt;li&gt;Anonymous usage events and error reports now cover more actions, so we can fix problems faster.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/TironeAI/Tirone/releases/download/v0.2.4/Tirone-0.2.4.zip" length="15828751" type="application/octet-stream" sparkle:edSignature="vENc9xC8rLN/md68EuW74AEFmQfQ/rgktSHlMO+FD56ML5TOeP6pIZx6hM/sdDe9fJS0NsspMRSoK7+R+lSEDg==" />
+    </item>
+    <item>
       <title>Version 0.2.3</title>
       <pubDate>Wed, 02 Dec 2026 21:17:59 GMT</pubDate>
       <sparkle:version>0.2.3</sparkle:version>
