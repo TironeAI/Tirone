@@ -5,6 +5,15 @@
     <link>https://tironeai.github.io/Tirone/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Version 0.3.0</title>
+      <pubDate>Mon, 07 Dec 2026 20:23:47 GMT</pubDate>
+      <sparkle:version>0.3.0</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Spelling and grammar are checked only by your AI provider, so the underlines are more accurate.&lt;/li&gt;&lt;li&gt;A new setting opens the suggestion card on hover or on click: Settings → Appearance → Suggestion cards.&lt;/li&gt;&lt;li&gt;The &amp;quot;Open chat&amp;quot; button in the menu lines up with the other buttons.&lt;/li&gt;&lt;li&gt;A new Effort setting in Settings → AI sets how long the AI thinks before it answers.&lt;/li&gt;&lt;li&gt;With &amp;quot;Only my rules&amp;quot; you can keep whole groups of Tirone&amp;#x27;s built-in rules turned on: Settings → Core → Tirone built-in rules.&lt;/li&gt;&lt;li&gt;Problem reports are limited to a few an hour and a day to keep out spam.&lt;/li&gt;&lt;li&gt;When the built-in rules are off, the role picker and the checks that rely on them step aside, and each turned-off group can be added to your own rules as lines to fill in.&lt;/li&gt;&lt;li&gt;Replies work again with a Claude API key on the newest Claude models.&lt;/li&gt;&lt;li&gt;Tirone no longer needs Python or Apple&amp;#x27;s Command Line Tools on your Mac: everything it needs comes inside the app.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/TironeAI/Tirone/releases/download/v0.3.0/Tirone-0.3.0.zip" length="33762611" type="application/octet-stream" sparkle:edSignature="jk6rhxaIej+cfvrwh2gtqzGeXg/U892JteKHgMifTc2M6y9PrwFhp6KmIYMBCuf+k9M5BUCYpgT6KzaBaG41Aw==" />
+    </item>
+    <item>
       <title>Version 0.2.5</title>
       <pubDate>Mon, 07 Dec 2026 12:55:59 GMT</pubDate>
       <sparkle:version>0.2.5</sparkle:version>
