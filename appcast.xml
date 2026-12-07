@@ -5,6 +5,15 @@
     <link>https://tironeai.github.io/Tirone/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Version 0.2.5</title>
+      <pubDate>Mon, 07 Dec 2026 12:55:59 GMT</pubDate>
+      <sparkle:version>0.2.5</sparkle:version>
+      <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;A new Privacy step in onboarding shows what goes to your AI provider and what goes to us. Usage statistics and crash reports can be turned off at any time in Settings → General.&lt;/li&gt;&lt;li&gt;Tirone reads Slack in any interface language, not only English.&lt;/li&gt;&lt;li&gt;Message authors are read correctly: Slack&amp;#x27;s &amp;quot;Add to-do&amp;quot; button is no longer taken for the author, and a series of messages keeps its author.&lt;/li&gt;&lt;li&gt;Threads opened from a file or image preview are read like any other thread.&lt;/li&gt;&lt;li&gt;When the last messages in a thread are yours, the suggested reply continues your thought instead of answering you.&lt;/li&gt;&lt;li&gt;A new setting lets Tirone skip group messages, like direct messages and private channels.&lt;/li&gt;&lt;li&gt;With &amp;quot;Only my rules&amp;quot; you can pick a folder, and Tirone reads its text files as your rules.&lt;/li&gt;&lt;li&gt;System Settings opens for Accessibility only when access is actually missing.&lt;/li&gt;&lt;li&gt;The Russian interface texts were reviewed and made consistent, and the menu button now says &amp;quot;Open chat&amp;quot;.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/TironeAI/Tirone/releases/download/v0.2.5/Tirone-0.2.5.zip" length="15875154" type="application/octet-stream" sparkle:edSignature="SXIE8f4bfYbiWcIgUaOjJviduYRjSINqrbcq8+irKJsp6kp62tbEyvwu9dtPFJB6eV1y197lm+yCHNkAlnlxAQ==" />
+    </item>
+    <item>
       <title>Version 0.2.4</title>
       <pubDate>Thu, 03 Dec 2026 21:41:35 GMT</pubDate>
       <sparkle:version>0.2.4</sparkle:version>
